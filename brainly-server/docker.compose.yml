@@ -1,0 +1,14 @@
+services:
+  db:
+    image: mongo
+    environment:
+      MONGO_INITDB_ROOT_PASSWORD: brain
+      MONGO_INITDB_ROOT_USERNAME: brain
+      MONGO_INITDB_DATABASE : brain
+    ports:
+      - 27017:27017
+    volumes:
+      - db_data:/data/db
+
+volumes:
+  db_data:   
